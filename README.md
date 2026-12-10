@@ -6,19 +6,13 @@
 
 ## Features
 
-- **Real-Time Messaging**: Instant communication with no delays.
-- **Code Snippets**: Share and format code directly in the chat.
-- **Markdown Support**: Use Markdown to format your messages.
-- **Channels and Groups**: Organize conversations into public or private channels.
-- **File Sharing**: Upload and share files with your team.
-- **Dark Mode**: A sleek, developer-friendly dark theme.
-- **Cross-Platform**: Available on web, desktop, and mobile.
+- **Real-Time Messaging**: One-to-one chats delivered instantly over Socket.IO.
+- **Image Sharing**: Send images in a chat (stored on Cloudinary).
+- **Online Status**: See who is online, and filter the contact list to online users only.
+- **Profiles**: Sign up, log in and set a profile picture.
+- **Themes**: Pick a theme on the Settings page, light and dark included.
 
 ---
-
-## Live App
-You can check out the live app [here](https://dev-chat-rox8.onrender.com).
-****
 
 ## Installation
 
@@ -32,7 +26,7 @@ You can check out the live app [here](https://dev-chat-rox8.onrender.com).
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/dev-chat.git
+   git clone https://github.com/devalcodes/dev-chat.git
    cd dev-chat
 
 2. Install dependencies:
@@ -40,9 +34,9 @@ You can check out the live app [here](https://dev-chat-rox8.onrender.com).
    npm run build
 
 3. Set up environment variables:
-   Create a `.env` file in the root directory and add the following:
+   Create a `.env` file in the `backend` folder and add the following:
    ```bash
-    PORT=3000
+    PORT=5001
     MONGODB_URI=
     JWT_SECRET=
     NODE_ENV=development
@@ -50,32 +44,34 @@ You can check out the live app [here](https://dev-chat-rox8.onrender.com).
     CLOUDINARY_API_KEY=
     CLOUDINARY_API_SECRET=
 
-5. Start the development server:
+5. Start the backend and the frontend, each in its own terminal:
    ```bash
-   npm run dev
+   npm run dev --prefix backend
+   npm run dev --prefix frontend
 
 6. Open your browser and navigate to:
    ```bash
-   http://localhost:3000
+   http://localhost:5173
 
 ---
 
 ## Usage
 
 1. **Sign Up**: Create an account or log in with your existing credentials.
-2. **Join Channels**: Browse or create channels to start chatting.
-3. **Share Code**: Use the code snippet feature to share formatted code.
-4. **Collaborate**: Communicate with your team in real-time.
+2. **Pick a Contact**: Choose someone from the sidebar to open a chat.
+3. **Send Messages and Images**: Type a message or attach an image.
+4. **Change the Look**: Choose a theme on the Settings page.
 
 ---
 
 ## Tech Stack
 
-- **Frontend**: React, Tailwind CSS
+- **Frontend**: React, Tailwind CSS, daisyUI, Zustand
 - **Backend**: Node.js, Express.js
 - **Database**: MongoDB
 - **Authentication**: JSON Web Tokens (JWT)
 - **Real-Time Communication**: Socket.IO
+- **Image Storage**: Cloudinary
 
 ---
 
@@ -102,3 +98,10 @@ For questions or support, feel free to reach out:
 
 - **Email**: devalcodes@gmail.com
 - **GitHub**: [Dev Chat Repository](https://github.com/devalcodes/dev-chat)
+
+## Author
+
+Dev Chat was built by **Devalnath Manikandan (Deval Nath)**, an organic growth marketer and software engineer, as one of his early full-stack projects. His name is also written as one word, devalnath or devalnathmanikandan.
+
+- Website: [devalnath.com](https://www.devalnath.com)
+- GitHub: [@devalcodes](https://github.com/devalcodes)
